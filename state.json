@@ -2089,36 +2089,6 @@
  },
  "notices": [
   {
-   "source": "AIIMS New Delhi",
-   "level": "central",
-   "state": "Delhi",
-   "text": "आईसीएमआर वित्त पोषित अस्थायी पद (प्रोजेक्ट टेक्निकल सपोर्ट - III, आंप्ट्रोमेट्रिस्ट)के लिए आवेदन आवेदन आंमत्रित किए जाते है, ई.एन.टी विभाग, एम्स/Applications are invited for post (Project Technical Support-III, Optometrist) in an ICMR funded project at Dept. of ENT, AIIMS (Project Code I-1750)",
-   "url": "https://aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25111",
-   "context": "13. Advertisement for Recruitment आईसीएमआर वित्त पोषित अस्थायी पद (प्रोजेक्ट टेक्निकल सपोर्ट - III, आंप्ट्रोमेट्रिस्ट)के लिए आवेदन आवेदन आंमत्रित किए जाते है, ई.एन.टी विभाग, एम्स/Applications are invited for post (Project Technical Support-III, Optometrist) in an ICMR funded project at Dept. of ENT,",
-   "page": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "facts": {
-    "is_recruitment": true,
-    "org": "AIIMS New Delhi",
-    "post_hi": "प्रोजेक्ट टेक्निकल सपोर्ट - III (ऑप्टोमेट्रिस्ट)",
-    "post_en": "Project Technical Support-III (Optometrist)",
-    "total_posts": null,
-    "qualification_hi": null,
-    "age_min": null,
-    "age_max": null,
-    "fee_hi": null,
-    "start_date": "2026-11-12",
-    "last_date": "2026-11-22",
-    "apply_link": null,
-    "category": "health",
-    "importance": 2,
-    "summary_hi": "एम्स नई दिल्ली के ई.एन.टी विभाग में आईसीएमआर (ICMR) वित्त पोषित प्रोजेक्ट के तहत प्रोजेक्ट टेक्निकल सपोर्ट-III (ऑप्टोमेट्रिस्ट) के अस्थायी पद पर भर्ती के लिए आवेदन आमंत्रित किए गए हैं। इच्छुक उम्मीदवार 22 नवंबर 2026 तक आवेदन कर सकते हैं।",
-    "state": "Delhi"
-   },
-   "found": "2026-11-12T19:50:38.259148+05:30",
-   "short": null,
-   "digest": "ceFHZ1IRWOc"
-  },
-  {
    "source": "IBPS",
    "level": "central",
    "state": "India",
@@ -4332,7 +4302,7 @@
    },
    "found": "2026-12-03T14:08:31.294068+05:30",
    "short": null,
-   "digest": null
+   "digest": "RV5AcFLIdYM"
   },
   {
    "source": "AIIMS New Delhi",
@@ -4363,10 +4333,10 @@
    },
    "found": "2026-12-03T14:08:34.558619+05:30",
    "short": null,
-   "digest": null
+   "digest": "RV5AcFLIdYM"
   }
  ],
- "upload_day": "2026-11-28",
+ "upload_day": "2026-12-03",
  "uploads_today": 1,
  "retry": [
   {
