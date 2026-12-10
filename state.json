@@ -4670,7 +4670,7 @@
    },
    "found": "2026-12-10T03:29:26.971225+05:30",
    "short": null,
-   "digest": null
+   "digest": "U4Ruv7fABp0"
   },
   {
    "source": "AIIMS New Delhi",
@@ -4700,7 +4700,7 @@
    },
    "found": "2026-12-10T03:31:00.235267+05:30",
    "short": null,
-   "digest": null
+   "digest": "U4Ruv7fABp0"
   },
   {
    "source": "AIIMS New Delhi",
@@ -4730,7 +4730,7 @@
    },
    "found": "2026-12-10T03:31:29.009756+05:30",
    "short": null,
-   "digest": null
+   "digest": "U4Ruv7fABp0"
   },
   {
    "source": "Patna High Court",
@@ -4760,10 +4760,10 @@
    },
    "found": "2026-12-10T03:37:40.873755+05:30",
    "short": null,
-   "digest": null
+   "digest": "U4Ruv7fABp0"
   }
  ],
- "upload_day": "2026-12-09",
- "uploads_today": 4,
+ "upload_day": "2026-12-10",
+ "uploads_today": 1,
  "retry": []
 }
