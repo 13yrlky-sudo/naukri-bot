@@ -5046,7 +5046,7 @@
    },
    "found": "2026-12-12T05:44:57.333773+05:30",
    "short": null,
-   "digest": null
+   "digest": "u3XHSlIuqTA"
   },
   {
    "source": "Delhi University",
@@ -5076,10 +5076,10 @@
    },
    "found": "2026-12-12T05:48:36.437032+05:30",
    "short": null,
-   "digest": null
+   "digest": "u3XHSlIuqTA"
   }
  ],
- "upload_day": "2026-12-10",
- "uploads_today": 2,
+ "upload_day": "2026-12-12",
+ "uploads_today": 1,
  "retry": []
 }
