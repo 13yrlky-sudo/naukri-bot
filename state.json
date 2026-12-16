@@ -5293,7 +5293,7 @@
    },
    "found": "2026-12-17T01:15:10.141121+05:30",
    "short": null,
-   "digest": null
+   "digest": "2iRjP9HR-6c"
   },
   {
    "source": "AIIMS New Delhi",
@@ -5323,7 +5323,7 @@
    },
    "found": "2026-12-17T01:15:33.234760+05:30",
    "short": null,
-   "digest": null
+   "digest": "2iRjP9HR-6c"
   },
   {
    "source": "AIIMS New Delhi",
@@ -5353,10 +5353,10 @@
    },
    "found": "2026-12-17T01:16:13.625988+05:30",
    "short": null,
-   "digest": null
+   "digest": "2iRjP9HR-6c"
   }
  ],
- "upload_day": "2026-12-16",
- "uploads_today": 2,
+ "upload_day": "2026-12-17",
+ "uploads_today": 1,
  "retry": []
 }
